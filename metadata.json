@@ -1,0 +1,6 @@
+{
+  "name": "Board Sharing & AiloveU Bot Demo",
+  "description": "Interactive Telegram chatbot simulation showcase for Board Sharing (digital neighborhood ads platform in Ждановичи) and AiloveU (the smart AI relationship compatibility analyzer).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
